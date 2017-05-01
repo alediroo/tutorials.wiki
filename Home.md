@@ -1,0 +1,3 @@
+## welcome to the dogs repo wiki, the est one yall.## 
+
+more to come soon...
